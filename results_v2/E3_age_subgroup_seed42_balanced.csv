@@ -1,0 +1,5 @@
+Seed,ClassWeight,Group,N,Pos,Recall,Specificity,AUC
+42,balanced,全部,154,54,0.685,0.8,0.824
+42,balanced,21–29 歲,85,16,0.375,0.87,0.759
+42,balanced,30–44 歲,40,26,0.769,0.643,0.805
+42,balanced,45 歲以上,29,12,0.917,0.647,0.843
